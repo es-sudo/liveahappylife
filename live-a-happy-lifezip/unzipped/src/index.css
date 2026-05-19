@@ -1,0 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Poppins", ui-sans-serif, system-ui, sans-serif;
+  
+  --color-bg: #faf6f0;
+  --color-card: #f2e4c8;
+  --color-accent: #c4623a;
+  --color-text-main: #2c2c2c;
+  
+  --radius-app: 4px;
+}
+
+@layer base {
+  body {
+    @apply bg-bg text-text-main font-sans;
+  }
+}
+
+.premium-gradient {
+  background: linear-gradient(135deg, #c4623a 0%, #e07a51 100%);
+}
+
+.dot-pattern {
+  background-image: radial-gradient(circle at 10% 20%, #c4623a 1px, transparent 1px);
+  background-size: 10px 10px;
+}

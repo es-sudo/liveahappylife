@@ -1,0 +1,8 @@
+{
+  "name": "Live a Happy Life",
+  "description": "A wellness and mindfulness app designed to help users live a happier, more intentional life through mood tracking, reflection, and growth insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
